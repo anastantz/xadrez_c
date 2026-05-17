@@ -10,8 +10,7 @@
  * Cavalo: loops aninhados complexos com continue e break, L para cima e direita
  */
 
-
-    /*
+/*
  * FUNCAO RECURSIVA: moverTorre
  *
  * Parametro: casas - numero de casas restantes a percorrer
@@ -42,7 +41,7 @@ void moverTorre(int casas) {
  * O enunciado exige simultaneamente recursividade E loops
  * aninhados para o Bispo. A solucao combina os dois:
  * a recursao controla quantas casas diagonais restam,
- * e os loops aninhados representam as duas componentes
+ * e os loops aninhados representam os dois componentes
  * direcionais de cada casa diagonal percorrida.
  */
 void moverBispo(int casas) {
@@ -154,8 +153,10 @@ int main() {
 
             /* break explicito: encerra o loop apos o passo lateral,
              * mesmo que CASAS_CAVALO_DIREITA fosse maior que 1. */
-            break;      }
-    
+            break;
+        }
+    }
+
     /* Encerramento */
     printf("\n=================================\n");
     printf("Simulacao concluida.\n");
